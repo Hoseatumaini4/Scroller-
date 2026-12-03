@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mindful Scroll</string>
+    <string name="service_desc">Scrolls only the apps you allow, enforces your daily time limit, and checks the screen on this phone to skip unsafe videos. Nothing is uploaded.</string>
+</resources>

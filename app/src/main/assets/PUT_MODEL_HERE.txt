@@ -1,0 +1,3 @@
+Add the AI model to this folder with the exact name: nsfw.tflite
+Source: https://github.com/GantMan/nsfw_model/releases/tag/1.1.0
+Without it, only the blocked-words filter works.
